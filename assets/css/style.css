@@ -207,3 +207,21 @@ html[lang="ko"] .hero h1[lang="en"] .h1-title { font-family: "Source Serif 4", G
 
 .hero-vart { margin: 18px 0 0; font-family: var(--sans); font-weight: 700; color: var(--accent); font-size: clamp(17px, 1.9vw, 22px); letter-spacing: -.005em; }
 .hero h1 .h1-title { max-width: 24ch; }
+
+/* K-BRIC update: B.R.I.C. emphasis, bigger VART, QR, chairs */
+.bric { font-weight: 800; color: var(--ink); letter-spacing: .02em; }
+.hero-vart { font-size: clamp(20px, 2.5vw, 29px); line-height: 1.3; margin-top: 20px; }
+.bric-qr { display: inline-flex; align-items: center; gap: 14px; margin-top: 22px; padding: 10px 18px 10px 10px; background: var(--white); border: 1px solid var(--line); border-radius: 14px; text-decoration: none; color: var(--ink); transition: border-color .15s, box-shadow .15s; }
+.bric-qr:hover, .bric-qr:focus-visible { border-color: var(--accent); box-shadow: 0 4px 16px rgba(20,50,74,.12); }
+.bric-qr img { width: 84px; height: 84px; display: block; }
+.bric-qr span { display: flex; flex-direction: column; font-size: 14px; line-height: 1.35; color: var(--ink-2); }
+.bric-qr strong { font-size: 19px; font-weight: 800; color: var(--ink); letter-spacing: .03em; }
+.bric-qr em { font-style: normal; color: var(--accent); font-weight: 600; }
+.program tr.session .s-chair { display: inline-flex; align-items: center; gap: 8px; vertical-align: middle; }
+.chair-mini { width: 40px; height: 40px; border-radius: 50%; object-fit: cover; border: 2px solid #CFE2EC; }
+.sub-h { margin: 44px 0 16px; font-size: 20px; }
+.chair-tag { display: inline-block; font-size: 11px; letter-spacing: .14em; font-weight: 700; color: var(--band); text-transform: uppercase; margin-bottom: 4px; }
+.footer-bric { display: inline-flex; align-items: center; gap: 12px; color: #fff; text-decoration: none; }
+.footer-bric img { width: 56px; height: 56px; background: #fff; padding: 3px; border-radius: 6px; }
+.footer-bric span { display: flex; flex-direction: column; font-size: 13px; color: #CFE2EC; }
+.footer-bric strong { font-size: 17px; color: #fff; letter-spacing: .03em; }
