@@ -195,3 +195,12 @@ html[lang="ko"] .program tr.session .s-title { font-weight: 600; }
 @media (max-width: 760px) {
   .nav-right { gap: 12px; }
 }
+
+/* ---------- K-BRIC title, plenary ---------- */
+.hero h1 .h1-brand { display: block; font-size: 1.35em; letter-spacing: -.01em; line-height: 1; margin-bottom: 14px; }
+.hero h1 .h1-title { display: block; font-size: .62em; line-height: 1.15; max-width: 22ch; color: var(--ink); }
+html[lang="ko"] .hero h1[lang="en"] .h1-title { font-family: "Source Serif 4", Georgia, serif; }
+.hero-sub { font-style: normal; font-family: var(--sans); font-size: 15.5px; color: var(--ink-2); max-width: 640px; }
+.badge-pl { background: var(--accent); color: var(--white); }
+.plenary-tag { display: inline-block; font-size: 11px; font-weight: 700; letter-spacing: .16em; color: var(--accent); margin-bottom: 2px; }
+.speaker-plenary { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
