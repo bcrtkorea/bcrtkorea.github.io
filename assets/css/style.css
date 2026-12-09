@@ -233,3 +233,4 @@ html[lang="ko"] .hero h1[lang="en"] .h1-title { font-family: "Source Serif 4", G
 .badge-ed { background: #ECE6F4; color: #4E3F77; }
 .hero-sub strong { color: var(--ink); }
 .hero-meta p .hv { display: inline-block; vertical-align: top; }
+.signature .sig-role { display: block; margin-top: 4px; font-family: var(--sans); font-size: 14px; font-weight: 500; letter-spacing: .02em; color: var(--muted); }
